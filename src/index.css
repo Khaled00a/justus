@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Background: soft futuristic gradient */
+body {
+  @apply min-h-screen;
+  background: linear-gradient(135deg, #ffe6f0, #dbeafe, #fef9c3);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Fancy header title */
+h1, h2 {
+  font-family: 'Sacramento', cursive;
+}
+
+/* Card with glassy futuristic look */
+.card {
+  @apply rounded-3xl shadow-xl p-6;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Video container with neon border */
+.video-container {
+  @apply relative rounded-3xl overflow-hidden shadow-2xl;
+  border: 3px solid transparent;
+  background: linear-gradient(white, white) padding-box,
+              linear-gradient(90deg, #fb7185, #3b82f6, #facc15) border-box;
+}
+
+/* Chat futuristic glass panel */
+.chat-panel {
+  @apply flex flex-col h-full rounded-3xl shadow-xl;
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(25px);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Chat messages area */
+.chat-messages {
+  @apply flex-1 overflow-y-auto p-3 space-y-3;
+}
+
+/* My messages (futuristic bubble) */
+.msg-me {
+  @apply text-white self-end rounded-2xl px-4 py-2 max-w-[75%] shadow-lg;
+  background: linear-gradient(135deg, #ec4899, #f472b6);
+}
+
+/* Partner messages (soft bubble) */
+.msg-other {
+  @apply text-gray-800 self-start rounded-2xl px-4 py-2 max-w-[75%] shadow-md;
+  background: linear-gradient(135deg, #ffffff, #f3f4f6);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Input area */
+.chat-input {
+  @apply flex gap-2 p-2 mt-2 rounded-2xl;
+  background: rgba(255,255,255,0.6);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+.chat-input input {
+  @apply flex-1 rounded-xl border border-pink-200 px-3 py-2;
+}
+.chat-input button {
+  @apply rounded-xl px-4 py-2 text-white font-semibold shadow;
+  background: linear-gradient(135deg, #ec4899, #3b82f6);
+}
+.chat-input button:hover {
+  filter: brightness(1.1);
+}
